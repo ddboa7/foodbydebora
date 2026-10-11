@@ -238,6 +238,7 @@ en: {
     body: 'Everything stays small enough that we really cook together - and small enough that you know everyone by name by the time dessert arrives.',
     agenda: [
       { when: '26 November 2026', what: 'Warming kitchen', where: 'Oberwil, Zug · 18:30-22:00', price: 'Sign up', href: 'https://www.oberwilerkurse.ch/kurse/waermende-kueche-fuer-darm-und-seele-26-11-26/' },
+      { when: '12 December 2026', what: 'Christmas Tavolata', where: 'Rifferswil · 18:00-20:00', price: 'Sign up', href: 'https://eventfrog.ch/en/p/eating-drinking/dinner-event/christmas-tavolata-rifferswil-7513243215006295670.html' },
       { when: '14 January 2027', what: 'Gut & Mind', where: 'Oberwil, Zug · 18:30-22:00', price: 'Sign up', href: 'https://www.oberwilerkurse.ch/kurse/darm-und-psyche-14-1-27/' },
       { when: 'New dates coming', what: 'Protein-rich Ayurvedic cooking', where: 'Zug & surroundings · 3.5 h', price: 'Register interest', href: 'mailto:foodbydebora@gmail.com?subject=Interest%3A%20Protein-rich%20Ayurvedic%20cooking' },
       { when: 'Monthly', what: 'Vegan brunch', whatHref: 'https://www.veganbrunch.ch', where: 'Zürich · with Eat Positive', price: 'Ticket', href: 'https://eventfrog.ch/de/p/gruppen/eatpositive-brunch-7040765860948879483.html' },
@@ -741,6 +742,7 @@ de: {
     body: 'Alles bleibt klein genug, dass wir wirklich zusammen kochen - und klein genug, dass du bis zum Dessert alle Namen kennst.',
     agenda: [
       { when: '26. November 2026', what: 'Wärmende Küche', where: 'Oberwil, Zug · 18:30-22:00', price: 'Anmelden', href: 'https://www.oberwilerkurse.ch/kurse/waermende-kueche-fuer-darm-und-seele-26-11-26/' },
+      { when: '12. Dezember 2026', what: 'Weihnachts-Tavolata', where: 'Rifferswil · 18:00-20:00', price: 'Anmelden', href: 'https://eventfrog.ch/en/p/eating-drinking/dinner-event/christmas-tavolata-rifferswil-7513243215006295670.html' },
       { when: '14. Januar 2027', what: 'Darm & Psyche', where: 'Oberwil, Zug · 18:30-22:00', price: 'Anmelden', href: 'https://www.oberwilerkurse.ch/kurse/darm-und-psyche-14-1-27/' },
       { when: 'Neue Daten folgen', what: 'Eiweissreiche ayurvedische Küche', where: 'Zug & Umgebung · 3.5 h', price: 'Interesse melden', href: 'mailto:foodbydebora@gmail.com?subject=Interesse%3A%20Eiweissreiche%20ayurvedische%20K%C3%BCche' },
       { when: 'Monatlich', what: 'Veganer Brunch', whatHref: 'https://www.veganbrunch.ch', where: 'Zürich · mit Eat Positive', price: 'Ticket', href: 'https://eventfrog.ch/de/p/gruppen/eatpositive-brunch-7040765860948879483.html' },
