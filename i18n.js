@@ -6,17 +6,14 @@ en: {
     role: 'Psychologist (MSc) · Cert. Holistic Nutritionist · Vegan Chef',
     social: [
       { label: 'Instagram', href: 'https://www.instagram.com/wellbeingwithdebora/' },
-      { label: 'Facebook', href: 'https://www.facebook.com/foodbydebora' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/debora-d%C3%B6hrbeck-8b7bb9108/' },
-      { label: 'YouTube', href: 'https://www.youtube.com/channel/UCCGaVqjBz6wxDv6VS6nZTcg' },
-      { label: 'TikTok', href: 'https://www.tiktok.com/@wellbeingwithdebora?lang=en' },
     ],
     groups: [
       { title: 'Start here', items: [
         { label: 'About me', href: 'https://minimalist-traveller.com/about/' },
       ] },
       { title: 'Personalised mentoring', items: [
-        { label: 'Book an initial analysis, CHF 120', href: '#/counselling' },
+        { label: 'Book an initial analysis, CHF 120', href: '#/counselling', flags: '🇩🇪 🇬🇧' },
       ] },
       { title: 'Nourishing', items: [
         { label: 'Vegan & vegetarian catering', href: '#/catering' },
@@ -155,7 +152,7 @@ en: {
     title: 'Food that nourishes, and delights.',
     lede: 'My name is Debora and I work as a psychologist and nutritionist, and I run a catering service. I cook homemade vegan and vegetarian meals for private and corporate events. Food that surprises you, is good for you in the long term and is filling. My cooking is shaped by flavours from Asia, the Middle East and the Mediterranean.',
     cta1: 'Request an offer', cta2: 'Browse the cookbook',
-    stats: [['80+', 'Recipes published'], ['8 yrs', 'Cooking for events'], ['350+', 'Consultations delivered'], ['50', 'Five-star reviews']],
+    stats: [['80+', 'Recipes published'], ['8 yrs', 'Cooking for events'], ['400+', 'Consultations delivered'], ['50', 'Five-star reviews']],
     badge: 'Certified nutritionist - Ayurveda & gut health.',
     approachEyebrow: 'How I cook',
     approachTitle: 'Craft you can taste',
@@ -237,10 +234,10 @@ en: {
     secEyebrow: 'Agenda', secTitle: 'What is coming up next',
     body: 'Everything stays small enough that we really cook together - and small enough that you know everyone by name by the time dessert arrives.',
     agenda: [
-      { when: '26 November 2026', what: 'Warming kitchen', where: 'Oberwil, Zug · 18:30-22:00', price: 'Sign up', href: 'https://www.oberwilerkurse.ch/kurse/waermende-kueche-fuer-darm-und-seele-26-11-26/' },
       { when: '12 December 2026', what: 'Christmas Tavolata', where: 'Rifferswil · 18:00-20:00', price: 'Sign up', href: 'https://eventfrog.ch/en/p/eating-drinking/dinner-event/christmas-tavolata-rifferswil-7513243215006295670.html' },
       { when: '14 January 2027', what: 'Gut & Mind', where: 'Oberwil, Zug · 18:30-22:00', price: 'Sign up', href: 'https://www.oberwilerkurse.ch/kurse/darm-und-psyche-14-1-27/' },
       { when: 'New dates coming', what: 'Protein-rich Ayurvedic cooking', where: 'Zug & surroundings · 3.5 h', price: 'Register interest', href: 'mailto:foodbydebora@gmail.com?subject=Interest%3A%20Protein-rich%20Ayurvedic%20cooking' },
+      { when: 'New dates coming', what: 'Warming kitchen', where: 'Zug & surroundings · 3.5 h', price: 'Register interest', href: 'mailto:foodbydebora@gmail.com?subject=Interest%3A%20Warming%20kitchen' },
       { when: 'Monthly', what: 'Vegan brunch', whatHref: 'https://www.veganbrunch.ch', where: 'Zürich · with Eat Positive', price: 'Ticket', href: 'https://eventfrog.ch/de/p/gruppen/eatpositive-brunch-7040765860948879483.html' },
       { when: 'Monthly', what: 'Potluck & Tavolata', where: 'Rifferswil · with Vegans in Zug', price: 'Meetup', href: 'https://www.meetup.com/de-DE/vegans-in-zug/' },
       { when: 'Monthly', what: 'Potluck', where: 'Zürich · with Eat Positive', price: 'Meetup', href: 'https://www.meetup.com/de-DE/eat-positive/' },
@@ -462,7 +459,7 @@ en: {
       'Bachelor in Psychology. Minor: Educational science & art history (09/2010 - 06/2013)',
       'Holistic nutrition and health counselling, Akademie der Naturheilkunde (10/2020 - 01/2022)',
       'Various courses and seminars in gut health and Ayurveda',
-      '350+ consultations delivered',
+      '400+ consultations delivered',
     ],
   },
   testimonialsCounselling: {
@@ -510,17 +507,14 @@ de: {
     role: 'Psychologin (MSc) · Zert. ganzheitliche Ernährungsberaterin · Vegane Köchin',
     social: [
       { label: 'Instagram', href: 'https://www.instagram.com/wellbeingwithdebora/' },
-      { label: 'Facebook', href: 'https://www.facebook.com/foodbydebora' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/debora-d%C3%B6hrbeck-8b7bb9108/' },
-      { label: 'YouTube', href: 'https://www.youtube.com/channel/UCCGaVqjBz6wxDv6VS6nZTcg' },
-      { label: 'TikTok', href: 'https://www.tiktok.com/@wellbeingwithdebora?lang=en' },
     ],
     groups: [
       { title: 'Starte hier', items: [
         { label: 'Über mich', href: 'https://minimalist-traveller.com/about/' },
       ] },
       { title: 'Personalisiertes Mentoring', items: [
-        { label: 'Erstanalyse buchen, CHF 120', href: '#/counselling' },
+        { label: 'Erstanalyse buchen, CHF 120', href: '#/counselling', flags: '🇩🇪 🇬🇧' },
       ] },
       { title: 'Nährendes', items: [
         { label: 'Veganes & vegetarisches Catering', href: '#/catering' },
@@ -659,7 +653,7 @@ de: {
     title: 'Essen, das nährt und begeistert.',
     lede: 'Mein Name ist Debora und ich arbeite als Psychologin und Ernährungsberaterin und betreibe einen Catering-Service. Ich koche hausgemachte vegane und vegetarische Gerichte für private Anlässe und Firmenanlässe, die kulinarisch überraschen, nachhaltig gut tun und sättigen. Meine Küche ist geprägt von Aromen aus Asien, dem Nahen Osten und dem Mittelmeerraum.',
     cta1: 'Angebot anfragen', cta2: 'Kochbuch entdecken',
-    stats: [['80+', 'Rezepte veröffentlicht'], ['8 Jahre', 'Kochen für Anlässe'], ['350+', 'Beratungen durchgeführt'], ['50', 'Fünf-Sterne-Bewertungen']],
+    stats: [['80+', 'Rezepte veröffentlicht'], ['8 Jahre', 'Kochen für Anlässe'], ['400+', 'Beratungen durchgeführt'], ['50', 'Fünf-Sterne-Bewertungen']],
     badge: 'Zertifizierte Ernährungsberaterin - Ayurveda & Darmgesundheit.',
     approachEyebrow: 'Wie ich koche',
     approachTitle: 'Handwerk, das man schmeckt',
@@ -741,10 +735,10 @@ de: {
     secEyebrow: 'Agenda', secTitle: 'Was als Nächstes ansteht',
     body: 'Alles bleibt klein genug, dass wir wirklich zusammen kochen - und klein genug, dass du bis zum Dessert alle Namen kennst.',
     agenda: [
-      { when: '26. November 2026', what: 'Wärmende Küche', where: 'Oberwil, Zug · 18:30-22:00', price: 'Anmelden', href: 'https://www.oberwilerkurse.ch/kurse/waermende-kueche-fuer-darm-und-seele-26-11-26/' },
       { when: '12. Dezember 2026', what: 'Weihnachts-Tavolata', where: 'Rifferswil · 18:00-20:00', price: 'Anmelden', href: 'https://eventfrog.ch/en/p/eating-drinking/dinner-event/christmas-tavolata-rifferswil-7513243215006295670.html' },
       { when: '14. Januar 2027', what: 'Darm & Psyche', where: 'Oberwil, Zug · 18:30-22:00', price: 'Anmelden', href: 'https://www.oberwilerkurse.ch/kurse/darm-und-psyche-14-1-27/' },
       { when: 'Neue Daten folgen', what: 'Eiweissreiche ayurvedische Küche', where: 'Zug & Umgebung · 3.5 h', price: 'Interesse melden', href: 'mailto:foodbydebora@gmail.com?subject=Interesse%3A%20Eiweissreiche%20ayurvedische%20K%C3%BCche' },
+      { when: 'Neue Daten folgen', what: 'Wärmende Küche', where: 'Zug & Umgebung · 3.5 h', price: 'Interesse melden', href: 'mailto:foodbydebora@gmail.com?subject=Interesse%3A%20W%C3%A4rmende%20K%C3%BCche' },
       { when: 'Monatlich', what: 'Veganer Brunch', whatHref: 'https://www.veganbrunch.ch', where: 'Zürich · mit Eat Positive', price: 'Ticket', href: 'https://eventfrog.ch/de/p/gruppen/eatpositive-brunch-7040765860948879483.html' },
       { when: 'Monatlich', what: 'Potluck & Tavolata', where: 'Rifferswil · mit Vegans in Zug', price: 'Meetup', href: 'https://www.meetup.com/de-DE/vegans-in-zug/' },
       { when: 'Monatlich', what: 'Potluck', where: 'Zürich · mit Eat Positive', price: 'Meetup', href: 'https://www.meetup.com/de-DE/eat-positive/' },
@@ -966,7 +960,7 @@ de: {
       'Bachelor in Psychology. Minor: Erziehungswissenschaften & Kunstgeschichte (09/2010 - 06/2013)',
       'Ganzheitliche Ernährungs- und Gesundheitsberatung bei der Akademie der Naturheilkunde (10/2020 - 01/2022)',
       'Diverse Kurse und Seminare im Bereich Darmgesundheit und Ayurveda',
-      '350+ Beratungen durchgeführt',
+      '400+ Beratungen durchgeführt',
     ],
   },
   testimonialsCounselling: {

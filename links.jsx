@@ -6,6 +6,10 @@ const SOCIAL_ICONS = {
   TikTok: 'M16.6 2h-3.1v13.1a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V9.5a5.7 5.7 0 1 0 4.92 5.64V8.6a5.6 5.6 0 0 0 3.4 1.15V6.65a2.9 2.9 0 0 1-2.05-.85 2.9 2.9 0 0 1-1.35-2.4V2Z',
 };
 
+const flagStyle={width:'21px',height:'14px',borderRadius:'2px',boxShadow:'0 0 0 1px rgba(60,50,40,.15)',display:'block'};
+const FlagDE = () => <svg viewBox="0 0 5 3" style={flagStyle} aria-hidden="true"><rect width="5" height="1" y="0" fill="#000" /><rect width="5" height="1" y="1" fill="#D00" /><rect width="5" height="1" y="2" fill="#FFCE00" /></svg>;
+const FlagGB = () => <svg viewBox="0 0 60 30" style={flagStyle} preserveAspectRatio="none" aria-hidden="true"><clipPath id="gbc"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" /></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169" /><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" strokeWidth="6" /><path d="M0,0 L60,30 M60,0 L0,30" clipPath="url(#gbc)" stroke="#C8102E" strokeWidth="4" /><path d="M30,0 v30 M0,15 h60" stroke="#fff" strokeWidth="10" /><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" strokeWidth="6" /></svg>;
+
 const LINK_ROUTES = { '#/counselling': 'counselling', '#/catering': 'catering', '#/cookbook': 'cookbook', '#/recipes': 'recipes', '#/workshops': 'workshops', '#/shop': 'shop' };
 
 function Links() {
@@ -33,7 +37,7 @@ function Links() {
               <div className="links-list">
                 {g.items.map((it) => (
                   <a key={it.label} className="link-row" href={LINK_ROUTES[it.href] ? pageUrl(LINK_ROUTES[it.href], lang) : it.href} target={LINK_ROUTES[it.href] ? undefined : '_blank'} rel="noopener">
-                    <span>{it.label}</span>
+                    <span>{it.label}{it.flags && <span className="link-flags" role="img" aria-label="Deutsch / English" style={{display:'inline-flex',gap:'6px',marginLeft:'10px',verticalAlign:'-2px'}}><FlagDE /><FlagGB /></span>}</span>
                     <span className="link-arrow" aria-hidden="true">→</span>
                   </a>
                 ))}
